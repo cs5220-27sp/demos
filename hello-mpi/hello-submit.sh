@@ -4,6 +4,6 @@
 #SBATCH -C cpu
 #SBATCH --time=00:00:15
 #SBATCH --qos=debug
-#SBATCH --account=m4776
+#SBATCH --account=m4341
 
 srun -n 4 -c 1 ./hello-mpi.x
